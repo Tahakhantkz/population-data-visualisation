@@ -50,7 +50,7 @@ Variables are converted into appropriate numeric, character, date, and factor fo
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/Tahakhantkz/population-data-visualisation.git
 ```
 
 ### Step 2: Install Required Packages
